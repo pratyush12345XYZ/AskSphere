@@ -1,0 +1,54 @@
+# Environment files
+.env
+backend/.env
+
+# Databases
+*.db
+*.sqlite
+asksphere.db
+
+# Virtual Environments
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Local data & uploads
+backend/uploads/
+uploads/
+backend/vector_store/
+vector_store/
+
+# Logs
+logs/
+backend/logs/
+*.log
+
+# Dependency directories
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Python cache & compiler outputs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
